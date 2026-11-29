@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "base_side": "minecraft:block/chiseled_quartz_block",
+    "base_top": "minecraft:block/chiseled_quartz_block_top",
+    "wool": "minecraft:block/black_wool",
+    "wool_top": "shiguang:block/display_stand_black_top",
+    "particle": "minecraft:block/black_wool"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 8, 16],
+      "faces": {
+        "north": {"uv": [0, 8, 16, 16], "texture": "#base_side"},
+        "south": {"uv": [0, 8, 16, 16], "texture": "#base_side"},
+        "east":  {"uv": [0, 8, 16, 16], "texture": "#base_side"},
+        "west":  {"uv": [0, 8, 16, 16], "texture": "#base_side"},
+        "up":    {"uv": [0, 0, 16, 16], "texture": "#base_top"},
+        "down":  {"uv": [0, 0, 16, 16], "texture": "#base_top"}
+      }
+    },
+    {
+      "from": [0.5, 8, 0.5],
+      "to": [15.5, 11.5, 15.5],
+      "faces": {
+        "north": {"uv": [0.5, 4, 15.5, 7.5], "texture": "#wool"},
+        "south": {"uv": [0.5, 4, 15.5, 7.5], "texture": "#wool"},
+        "east":  {"uv": [0.5, 4, 15.5, 7.5], "texture": "#wool"},
+        "west":  {"uv": [0.5, 4, 15.5, 7.5], "texture": "#wool"},
+        "up":    {"uv": [0.5, 0.5, 15.5, 15.5], "texture": "#wool"},
+        "down":  {"uv": [0.5, 0.5, 15.5, 15.5], "texture": "#wool"}
+      }
+    },
+    {
+      "from": [1.5, 11.5, 1.5],
+      "to": [14.5, 12.2, 14.5],
+      "faces": {
+        "north": {"uv": [1.5, 3, 14.5, 3.7], "texture": "#wool"},
+        "south": {"uv": [1.5, 3, 14.5, 3.7], "texture": "#wool"},
+        "east":  {"uv": [1.5, 3, 14.5, 3.7], "texture": "#wool"},
+        "west":  {"uv": [1.5, 3, 14.5, 3.7], "texture": "#wool"},
+        "up":    {"uv": [1.5, 1.5, 14.5, 14.5], "texture": "#wool_top"}
+      }
+    }
+  ]
+}
