@@ -3,6 +3,7 @@
     "base": "teleport_tablet:item/tablet_sandstone_base",
     "side": "teleport_tablet:item/tablet_sandstone_side",
     "flank": "teleport_tablet:item/tablet_sandstone_flank",
+    "ledge": "teleport_tablet:item/tablet_sandstone_ledge",
     "particle": "teleport_tablet:item/tablet_sandstone_base"
   },
   "elements": [
@@ -50,7 +51,7 @@
         "south": {"uv": [1, 10, 15, 16], "texture": "#side"},
         "east":  {"uv": [0, 10, 16, 16], "texture": "#flank"},
         "west":  {"uv": [0, 10, 16, 16], "texture": "#flank"},
-        "up":    {"uv": [2, 4, 14, 12], "texture": "#base"},
+        "up":    {"uv": [0, 4, 16, 12], "texture": "#ledge"},
         "down":  {"uv": [2, 4, 14, 12], "texture": "#base"}
       }
     },
@@ -74,7 +75,7 @@
         "south": {"uv": [2, 5, 14, 10], "texture": "#side"},
         "east":  {"uv": [0, 5, 16, 10], "texture": "#flank"},
         "west":  {"uv": [0, 5, 16, 10], "texture": "#flank"},
-        "up":    {"uv": [3, 4, 13, 12], "texture": "#base"},
+        "up":    {"uv": [0, 4, 16, 12], "texture": "#ledge"},
         "down":  {"uv": [3, 4, 13, 12], "texture": "#base"}
       }
     },
@@ -86,7 +87,7 @@
         "south": {"uv": [3, 2, 13, 5], "texture": "#side"},
         "east":  {"uv": [2, 2, 14, 5], "texture": "#flank"},
         "west":  {"uv": [2, 2, 14, 5], "texture": "#flank"},
-        "up":    {"uv": [4, 5, 12, 11], "texture": "#base"},
+        "up":    {"uv": [0, 5, 16, 11], "texture": "#ledge"},
         "down":  {"uv": [4, 5, 12, 11], "texture": "#base"}
       }
     },
@@ -98,7 +99,7 @@
         "south": {"uv": [4, 1, 12, 2], "texture": "#side"},
         "east":  {"uv": [2, 1, 14, 2], "texture": "#flank"},
         "west":  {"uv": [2, 1, 14, 2], "texture": "#flank"},
-        "up":    {"uv": [5, 5, 11, 11], "texture": "#base"},
+        "up":    {"uv": [0, 5, 16, 11], "texture": "#ledge"},
         "down":  {"uv": [5, 5, 11, 11], "texture": "#base"}
       }
     },
