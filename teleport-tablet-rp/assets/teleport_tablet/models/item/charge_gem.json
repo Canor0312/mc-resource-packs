@@ -1,0 +1,2518 @@
+{
+    "display":  {
+                    "thirdperson_lefthand":  {
+                                                 "translation":  [
+                                                                     0,
+                                                                     2,
+                                                                     1
+                                                                 ],
+                                                 "rotation":  [
+                                                                  65,
+                                                                  180,
+                                                                  0
+                                                              ],
+                                                 "scale":  [
+                                                               0.45,
+                                                               0.45,
+                                                               0.45
+                                                           ]
+                                             },
+                    "ground":  {
+                                   "translation":  [
+                                                       0,
+                                                       2,
+                                                       0
+                                                   ],
+                                   "rotation":  [
+                                                    15,
+                                                    180,
+                                                    0
+                                                ],
+                                   "scale":  [
+                                                 0.8,
+                                                 0.8,
+                                                 0.8
+                                             ]
+                               },
+                    "firstperson_lefthand":  {
+                                                 "translation":  [
+                                                                     1.5,
+                                                                     2.2,
+                                                                     1
+                                                                 ],
+                                                 "rotation":  [
+                                                                  10,
+                                                                  -125,
+                                                                  15
+                                                              ],
+                                                 "scale":  [
+                                                               0.45,
+                                                               0.45,
+                                                               0.45
+                                                           ]
+                                             },
+                    "thirdperson_righthand":  {
+                                                  "translation":  [
+                                                                      0,
+                                                                      2,
+                                                                      1
+                                                                  ],
+                                                  "rotation":  [
+                                                                   65,
+                                                                   180,
+                                                                   0
+                                                               ],
+                                                  "scale":  [
+                                                                0.45,
+                                                                0.45,
+                                                                0.45
+                                                            ]
+                                              },
+                    "fixed":  {
+                                  "translation":  [
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                                  "rotation":  [
+                                                   0,
+                                                   180,
+                                                   0
+                                               ],
+                                  "scale":  [
+                                                0.85,
+                                                0.85,
+                                                0.85
+                                            ]
+                              },
+                    "gui":  {
+                                "translation":  [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                "rotation":  [
+                                                 10,
+                                                 160,
+                                                 0
+                                             ],
+                                "scale":  [
+                                              0.9,
+                                              0.9,
+                                              0.9
+                                          ]
+                            },
+                    "firstperson_righthand":  {
+                                                  "translation":  [
+                                                                      1.5,
+                                                                      2.2,
+                                                                      1
+                                                                  ],
+                                                  "rotation":  [
+                                                                   10,
+                                                                   125,
+                                                                   -15
+                                                               ],
+                                                  "scale":  [
+                                                                0.45,
+                                                                0.45,
+                                                                0.45
+                                                            ]
+                                              }
+                },
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                2.375,
+                                                                2.375,
+                                                                13.625,
+                                                                13.625
+                                                            ],
+                                                     "texture":  "#front"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               3,
+                                                               2
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                2.375,
+                                                                2.375,
+                                                                13.625,
+                                                                13.625
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             3,
+                                                             2
+                                                         ],
+                                                  "texture":  "#back"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               3,
+                                                               2
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               3,
+                                                               2
+                                                           ],
+                                                    "texture":  "#back"
+                                                }
+                                   },
+                         "from":  [
+                                      3.5,
+                                      3.5,
+                                      6.9
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    12.5,
+                                    9.1
+                                ],
+                         "name":  "inner_face_disc"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0.5,
+                                                             6,
+                                                             2,
+                                                             10
+                                                         ],
+                                                  "texture":  "#back"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                }
+                                   },
+                         "from":  [
+                                      5.349,
+                                      1.6,
+                                      6.92
+                                  ],
+                         "to":  [
+                                    10.651,
+                                    14.4,
+                                    9.08
+                                ],
+                         "name":  "rim_0"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0.5,
+                                                             6,
+                                                             2,
+                                                             10
+                                                         ],
+                                                  "texture":  "#back"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                }
+                                   },
+                         "from":  [
+                                      1.6,
+                                      5.349,
+                                      6.925
+                                  ],
+                         "to":  [
+                                    14.4,
+                                    10.651,
+                                    9.075
+                                ],
+                         "name":  "rim_90"
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      5.349,
+                                      1.6,
+                                      6.93
+                                  ],
+                         "to":  [
+                                    10.651,
+                                    14.4,
+                                    9.07
+                                ],
+                         "name":  "rim_45",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0.5,
+                                                             6,
+                                                             2,
+                                                             10
+                                                         ],
+                                                  "texture":  "#back"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  -45
+                                      },
+                         "from":  [
+                                      5.349,
+                                      1.6,
+                                      6.935
+                                  ],
+                         "to":  [
+                                    10.651,
+                                    14.4,
+                                    9.065
+                                ],
+                         "name":  "rim_m45",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                6,
+                                                                2,
+                                                                10
+                                                            ],
+                                                     "texture":  "#back"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0.5,
+                                                             6,
+                                                             2,
+                                                             10
+                                                         ],
+                                                  "texture":  "#back"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0.5,
+                                                               6,
+                                                               2,
+                                                               10
+                                                           ],
+                                                    "texture":  "#back"
+                                                }
+                                   }
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      6.72
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    6.89
+                                ],
+                         "name":  "ring_f_n"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      6.72
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    6.89
+                                ],
+                         "name":  "ring_f_s"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      2.7,
+                                      5.9,
+                                      6.72
+                                  ],
+                         "to":  [
+                                    3.4,
+                                    10.1,
+                                    6.89
+                                ],
+                         "name":  "ring_f_w"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      12.6,
+                                      5.9,
+                                      6.72
+                                  ],
+                         "to":  [
+                                    13.3,
+                                    10.1,
+                                    6.89
+                                ],
+                         "name":  "ring_f_e"
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      6.725
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    6.885
+                                ],
+                         "name":  "ring_f_nw",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  -45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      6.725
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    6.885
+                                ],
+                         "name":  "ring_f_ne",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  -45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      6.725
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    6.885
+                                ],
+                         "name":  "ring_f_sw",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      6.725
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    6.885
+                                ],
+                         "name":  "ring_f_se",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      9.11
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    9.28
+                                ],
+                         "name":  "ring_b_n"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      9.11
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    9.28
+                                ],
+                         "name":  "ring_b_s"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      2.7,
+                                      5.9,
+                                      9.11
+                                  ],
+                         "to":  [
+                                    3.4,
+                                    10.1,
+                                    9.28
+                                ],
+                         "name":  "ring_b_w"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      12.6,
+                                      5.9,
+                                      9.11
+                                  ],
+                         "to":  [
+                                    13.3,
+                                    10.1,
+                                    9.28
+                                ],
+                         "name":  "ring_b_e"
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      9.115
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    9.2749999999999986
+                                ],
+                         "name":  "ring_b_nw",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  -45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      12.6,
+                                      9.115
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    13.3,
+                                    9.2749999999999986
+                                ],
+                         "name":  "ring_b_ne",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  -45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      9.115
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    9.2749999999999986
+                                ],
+                         "name":  "ring_b_sw",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      5.9,
+                                      2.7,
+                                      9.115
+                                  ],
+                         "to":  [
+                                    10.1,
+                                    3.4,
+                                    9.2749999999999986
+                                ],
+                         "name":  "ring_b_se",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      6.3,
+                                      6.3,
+                                      6.72
+                                  ],
+                         "to":  [
+                                    9.7,
+                                    9.7,
+                                    6.89
+                                ],
+                         "name":  "socket_a"
+                     },
+                     {
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      },
+                         "from":  [
+                                      6.3,
+                                      6.3,
+                                      6.725
+                                  ],
+                         "to":  [
+                                    9.7,
+                                    9.7,
+                                    6.885
+                                ],
+                         "name":  "socket_b",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "light_emission":  15,
+                         "from":  [
+                                      6.8,
+                                      6.8,
+                                      6.45
+                                  ],
+                         "to":  [
+                                    9.2,
+                                    9.2,
+                                    6.72
+                                ],
+                         "name":  "front_core_a",
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                10,
+                                                                10,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                10,
+                                                                10,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             10,
+                                                             10,
+                                                             16,
+                                                             16
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "front_core_b",
+                         "light_emission":  15,
+                         "to":  [
+                                    9.2,
+                                    9.2,
+                                    6.715
+                                ],
+                         "from":  [
+                                      6.8,
+                                      6.8,
+                                      6.455
+                                  ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                10,
+                                                                10,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                10,
+                                                                10,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             10,
+                                                             10,
+                                                             16,
+                                                             16
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               10,
+                                                               10,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ],
+                                          "axis":  "z",
+                                          "angle":  45
+                                      }
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      7,
+                                      12.6,
+                                      6.6
+                                  ],
+                         "to":  [
+                                    9,
+                                    14.4,
+                                    9.4
+                                ],
+                         "name":  "prong_t_base"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      7.35,
+                                      14.4,
+                                      6.95
+                                  ],
+                         "to":  [
+                                    8.65,
+                                    15.2,
+                                    9.05
+                                ],
+                         "name":  "prong_t_tip"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      7,
+                                      1.6,
+                                      6.6
+                                  ],
+                         "to":  [
+                                    9,
+                                    3.4,
+                                    9.4
+                                ],
+                         "name":  "prong_b_base"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      7.35,
+                                      0.8,
+                                      6.95
+                                  ],
+                         "to":  [
+                                    8.65,
+                                    1.6,
+                                    9.05
+                                ],
+                         "name":  "prong_b_tip"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      1.6,
+                                      7,
+                                      6.6
+                                  ],
+                         "to":  [
+                                    3.4,
+                                    9,
+                                    9.4
+                                ],
+                         "name":  "prong_l_base"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      0.8,
+                                      7.35,
+                                      6.95
+                                  ],
+                         "to":  [
+                                    1.6,
+                                    8.65,
+                                    9.05
+                                ],
+                         "name":  "prong_l_tip"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      12.6,
+                                      7,
+                                      6.6
+                                  ],
+                         "to":  [
+                                    14.4,
+                                    9,
+                                    9.4
+                                ],
+                         "name":  "prong_r_base"
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1,
+                                                                1,
+                                                                9,
+                                                                9
+                                                            ],
+                                                     "texture":  "#brass"
+                                                 },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             9,
+                                                             9
+                                                         ],
+                                                  "texture":  "#brass"
+                                              },
+                                       "east":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               9,
+                                                               9
+                                                           ],
+                                                    "texture":  "#brass"
+                                                }
+                                   },
+                         "from":  [
+                                      14.4,
+                                      7.35,
+                                      6.95
+                                  ],
+                         "to":  [
+                                    15.2,
+                                    8.65,
+                                    9.05
+                                ],
+                         "name":  "prong_r_tip"
+                     }
+                 ],
+    "textures":  {
+                     "brass":  "teleport_tablet:item/charge_gem_brass",
+                     "back":  "teleport_tablet:item/charge_gem_back",
+                     "front":  "teleport_tablet:item/charge_gem_front",
+                     "particle":  "teleport_tablet:item/charge_gem_front"
+                 }
+}
