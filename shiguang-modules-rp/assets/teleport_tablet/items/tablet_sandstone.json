@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "teleport_tablet:item/tablet_sandstone"
+  }
+}

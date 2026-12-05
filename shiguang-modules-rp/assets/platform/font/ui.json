@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uF808": -8,
+        "\uF820": -169
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "platform:gui/platform_ui_border.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "platform:gui/platform_ui_plain.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "platform:gui/platform_ui_checker.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "platform:gui/platform_ui_thick_border.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": ["\uE004"]
+    }
+  ]
+}

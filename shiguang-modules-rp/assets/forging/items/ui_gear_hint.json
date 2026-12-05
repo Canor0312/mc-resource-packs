@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "forging:item/ui_gear_hint"
+  }
+}

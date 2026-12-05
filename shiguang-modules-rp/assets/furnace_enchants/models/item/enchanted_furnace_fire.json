@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/furnace_front",
+    "front": "minecraft:block/furnace_front",
+    "side": "minecraft:block/furnace_side",
+    "top": "minecraft:block/furnace_top",
+    "bottom": "minecraft:block/furnace_top",
+    "frame": "furnace_enchants:block/frame_fire"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#front"},
+        "east":  {"uv": [0, 0, 16, 16], "texture": "#side"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#side"},
+        "west":  {"uv": [0, 0, 16, 16], "texture": "#side"},
+        "up":    {"uv": [0, 0, 16, 16], "texture": "#top"},
+        "down":  {"uv": [0, 0, 16, 16], "texture": "#bottom"}
+      }
+    },
+    {
+      "from": [-0.1, -0.1, -0.1],
+      "to": [16.1, 16.1, 16.1],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#frame"},
+        "east":  {"uv": [0, 0, 16, 16], "texture": "#frame"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#frame"},
+        "west":  {"uv": [0, 0, 16, 16], "texture": "#frame"},
+        "up":    {"uv": [0, 0, 16, 16], "texture": "#frame"},
+        "down":  {"uv": [0, 0, 16, 16], "texture": "#frame"}
+      }
+    }
+  ]
+}

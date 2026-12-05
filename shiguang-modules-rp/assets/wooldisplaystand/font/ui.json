@@ -1,0 +1,125 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uF808": -8,
+        "\uF820": -169,
+        "\uF821": -116,
+        "\uF822": 59
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_light_blue_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_white_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_orange_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_magenta_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_yellow_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_lime_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE006"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_pink_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE007"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_gray_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE008"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_light_gray_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE009"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_cyan_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_purple_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_blue_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_brown_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_green_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_red_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE00F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "wooldisplaystand:gui/display_stand_black_bg.png",
+      "height": 166,
+      "ascent": 14,
+      "chars": ["\uE010"]
+    }
+  ]
+}

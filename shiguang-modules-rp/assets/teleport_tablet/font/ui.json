@@ -1,0 +1,32 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uF808": -8,
+        "\uF820": -169
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "teleport_tablet:gui/tablet_network_bg.png",
+      "height": 222,
+      "ascent": 13,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "teleport_tablet:gui/tablet_settings_bg.png",
+      "height": 168,
+      "ascent": 13,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "teleport_tablet:gui/tablet_style_bg.png",
+      "height": 168,
+      "ascent": 13,
+      "chars": ["\uE003"]
+    }
+  ]
+}

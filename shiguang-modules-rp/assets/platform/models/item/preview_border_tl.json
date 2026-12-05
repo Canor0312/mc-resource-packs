@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "platform:item/preview_border_tl"
+  },
+  "display": {
+    "gui": {
+      "scale": [1.125, 1.125, 1]
+    }
+  }
+}
