@@ -14,7 +14,7 @@
 | `sandbag-rp` | `SandbagRP.zip` | `sandbag` (6) | 測試用稻草人／沙包（獨立開源用） |
 | `spirit-orb-rp` | `SpiritOrbRP.zip` | `spirit_orb` (16) | 生靈之球（獨立開源用） |
 | `teleport-tablet-rp` | `TeleportTabletRP.zip` | `teleport_tablet` (56) | 傳送石碑（獨立開源用） |
-| `wool-display-stand-rp` | `WoolDisplayStandRP.zip` | `wooldisplaystand` (65) | 16 色羊毛旋轉展示台（獨立開源用） |
+| `wool-display-stand-rp` | `WoolDisplayStandRP.zip` | `wool_display_stand` (65) | 16 色羊毛旋轉展示台（獨立開源用） |
 
 ## 檢查與打包指令
 
