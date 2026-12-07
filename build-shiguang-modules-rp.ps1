@@ -3,6 +3,15 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 $ResourcePackRoot = $PSScriptRoot
+$AuditScript = Join-Path $ResourcePackRoot 'audit-resourcepacks.ps1'
+if (Test-Path $AuditScript) {
+    Write-Host 'Running audit-resourcepacks.ps1 before build...'
+    & $AuditScript
+    if ($LASTEXITCODE -ne 0) {
+        throw 'Resource pack audit failed. Aborting build.'
+    }
+}
+
 $TargetDir = Join-Path $ResourcePackRoot 'shiguang-modules-rp'
 $TargetAssets = Join-Path $TargetDir 'assets'
 $ZipName = 'ShiguangModulesRP.zip'
@@ -37,7 +46,7 @@ if (Test-Path $ZipPath) {
 
 Push-Location $TargetDir
 try {
-    & $SevenZip a -tzip $ZipName 'pack.mcmeta' 'pack.png' 'assets' '-x!*.zip' '-x!sha1.txt' '-x!.git*' '-x!*.ps1' | Out-Null
+    & $SevenZip a -tzip $ZipName 'pack.mcmeta' 'pack.png' 'assets' '-x!*.zip' '-x!sha1.txt' '-x!.git*' '-x!*.ps1' '-x!*.md' | Out-Null
     if ($LASTEXITCODE -ne 0) {
         throw "7-Zip exited with code $LASTEXITCODE"
     }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arcane_enchanting_table:item/ui_prev_disabled"
+  }
+}
